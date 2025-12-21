@@ -72,10 +72,11 @@ export default function App() {
     let filtered = [...cars];
     
     if (searchTerm) {
+      const q = searchTerm.toLowerCase();
       filtered = filtered.filter(car => 
-        car.brand.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        car.model.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        car.city.toLowerCase().includes(searchTerm.toLowerCase())
+        (car.brand || '').toLowerCase().includes(q) ||
+        (car.model || '').toLowerCase().includes(q) ||
+        (car.city || '').toLowerCase().includes(q)
       );
     }
     
@@ -711,12 +712,13 @@ export default function App() {
                   <SelectTrigger>
                     <SelectValue placeholder="Select fuel type" />
                   </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="Petrol">Petrol</SelectItem>
-                    <SelectItem value="Diesel">Diesel</SelectItem>
-                    <SelectItem value="CNG">CNG</SelectItem>
-                    <SelectItem value="Electric">Electric</SelectItem>
-                  </SelectContent>
+                    <SelectContent>
+                      <SelectItem value="">Select fuel type</SelectItem>
+                      <SelectItem value="Petrol">Petrol</SelectItem>
+                      <SelectItem value="Diesel">Diesel</SelectItem>
+                      <SelectItem value="CNG">CNG</SelectItem>
+                      <SelectItem value="Electric">Electric</SelectItem>
+                    </SelectContent>
                 </Select>
               </div>
               <div>
@@ -726,6 +728,7 @@ export default function App() {
                     <SelectValue placeholder="Select transmission" />
                   </SelectTrigger>
                   <SelectContent>
+                    <SelectItem value="">Select transmission</SelectItem>
                     <SelectItem value="Manual">Manual</SelectItem>
                     <SelectItem value="Automatic">Automatic</SelectItem>
                   </SelectContent>
@@ -751,6 +754,7 @@ export default function App() {
                   <SelectValue placeholder="Select ownership" />
                 </SelectTrigger>
                 <SelectContent>
+                  <SelectItem value="">Select ownership</SelectItem>
                   <SelectItem value="First Owner">First Owner</SelectItem>
                   <SelectItem value="Second Owner">Second Owner</SelectItem>
                   <SelectItem value="Third Owner">Third Owner</SelectItem>
@@ -826,12 +830,13 @@ export default function App() {
                   <SelectTrigger>
                     <SelectValue placeholder="Select fuel type" />
                   </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="Petrol">Petrol</SelectItem>
-                    <SelectItem value="Diesel">Diesel</SelectItem>
-                    <SelectItem value="CNG">CNG</SelectItem>
-                    <SelectItem value="Electric">Electric</SelectItem>
-                  </SelectContent>
+                    <SelectContent>
+                      <SelectItem value="">Select fuel type</SelectItem>
+                      <SelectItem value="Petrol">Petrol</SelectItem>
+                      <SelectItem value="Diesel">Diesel</SelectItem>
+                      <SelectItem value="CNG">CNG</SelectItem>
+                      <SelectItem value="Electric">Electric</SelectItem>
+                    </SelectContent>
                 </Select>
               </div>
               <div>
@@ -841,6 +846,7 @@ export default function App() {
                     <SelectValue placeholder="Select transmission" />
                   </SelectTrigger>
                   <SelectContent>
+                    <SelectItem value="">Select transmission</SelectItem>
                     <SelectItem value="Manual">Manual</SelectItem>
                     <SelectItem value="Automatic">Automatic</SelectItem>
                   </SelectContent>
@@ -866,6 +872,7 @@ export default function App() {
                   <SelectValue placeholder="Select ownership" />
                 </SelectTrigger>
                 <SelectContent>
+                  <SelectItem value="">Select ownership</SelectItem>
                   <SelectItem value="First Owner">First Owner</SelectItem>
                   <SelectItem value="Second Owner">Second Owner</SelectItem>
                   <SelectItem value="Third Owner">Third Owner</SelectItem>
