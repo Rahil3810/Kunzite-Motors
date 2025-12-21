@@ -12,6 +12,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Car, Search, LogOut, User, Plus, Edit, Trash2, Phone, Mail, MapPin, Fuel, Calendar, Gauge, Settings } from 'lucide-react';
 
 export default function App() {
+  const ALL = "__all__";
   const [cars, setCars] = useState([]);
   const [filteredCars, setFilteredCars] = useState([]);
   const [filters, setFilters] = useState({ brands: [], cities: [], fuelTypes: [], years: [] });
@@ -25,17 +26,17 @@ export default function App() {
   
   // Filter states
   const [searchTerm, setSearchTerm] = useState('');
-  const [selectedBrand, setSelectedBrand] = useState('');
-  const [selectedCity, setSelectedCity] = useState('');
-  const [selectedFuelType, setSelectedFuelType] = useState('');
-  const [selectedYear, setSelectedYear] = useState('');
+  const [selectedBrand, setSelectedBrand] = useState(ALL);
+  const [selectedCity, setSelectedCity] = useState(ALL);
+  const [selectedFuelType, setSelectedFuelType] = useState(ALL);
+  const [selectedYear, setSelectedYear] = useState(ALL);
   const [priceRange, setPriceRange] = useState({ min: '', max: '' });
   
   // Form states
   const [authForm, setAuthForm] = useState({ name: '', email: '', password: '', phone: '' });
   const [carForm, setCarForm] = useState({
-    brand: '', model: '', year: '', price: '', fuelType: '', transmission: '',
-    kmDriven: '', city: '', ownership: '', description: '', images: []
+    brand: '', model: '', year: '', price: '', fuelType: ALL, transmission: ALL,
+    kmDriven: '', city: '', ownership: ALL, description: '', images: []
   });
   
   useEffect(() => {
@@ -80,19 +81,19 @@ export default function App() {
       );
     }
     
-    if (selectedBrand) {
+    if (selectedBrand !== ALL) {
       filtered = filtered.filter(car => car.brand === selectedBrand);
     }
     
-    if (selectedCity) {
+    if (selectedCity !== ALL) {
       filtered = filtered.filter(car => car.city === selectedCity);
     }
     
-    if (selectedFuelType) {
+    if (selectedFuelType !== ALL) {
       filtered = filtered.filter(car => car.fuelType === selectedFuelType);
     }
     
-    if (selectedYear) {
+    if (selectedYear !== ALL) {
       filtered = filtered.filter(car => car.year === parseInt(selectedYear));
     }
     
@@ -226,10 +227,10 @@ export default function App() {
   
   const clearFilters = () => {
     setSearchTerm('');
-    setSelectedBrand('');
-    setSelectedCity('');
-    setSelectedFuelType('');
-    setSelectedYear('');
+    setSelectedBrand(ALL);
+    setSelectedCity(ALL);
+    setSelectedFuelType(ALL);
+    setSelectedYear(ALL);
     setPriceRange({ min: '', max: '' });
   };
   
@@ -312,7 +313,7 @@ export default function App() {
                 <SelectValue placeholder="Brand" />
               </SelectTrigger>
               <SelectContent>
-                  <SelectItem value="">All Brands</SelectItem>
+                  <SelectItem value={ALL}>All Brands</SelectItem>
                   {filters.brands.map(brand => (
                     <SelectItem key={brand} value={brand}>{brand}</SelectItem>
                   ))}
@@ -324,7 +325,7 @@ export default function App() {
                 <SelectValue placeholder="City" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Cities</SelectItem>
+                <SelectItem value={ALL}>All Cities</SelectItem>
                 {filters.cities.map(city => (
                   <SelectItem key={city} value={city}>{city}</SelectItem>
                 ))}
@@ -338,7 +339,7 @@ export default function App() {
                 <SelectValue placeholder="Fuel Type" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Fuel Types</SelectItem>
+                <SelectItem value={ALL}>All Fuel Types</SelectItem>
                 {filters.fuelTypes.map(fuel => (
                   <SelectItem key={fuel} value={fuel}>{fuel}</SelectItem>
                 ))}
@@ -350,7 +351,7 @@ export default function App() {
                 <SelectValue placeholder="Year" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Years</SelectItem>
+                <SelectItem value={ALL}>All Years</SelectItem>
                 {filters.years.map(year => (
                   <SelectItem key={year} value={year.toString()}>{year}</SelectItem>
                 ))}
@@ -713,7 +714,7 @@ export default function App() {
                     <SelectValue placeholder="Select fuel type" />
                   </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="">Select fuel type</SelectItem>
+                      <SelectItem value={ALL}>Select fuel type</SelectItem>
                       <SelectItem value="Petrol">Petrol</SelectItem>
                       <SelectItem value="Diesel">Diesel</SelectItem>
                       <SelectItem value="CNG">CNG</SelectItem>
@@ -728,7 +729,7 @@ export default function App() {
                     <SelectValue placeholder="Select transmission" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">Select transmission</SelectItem>
+                    <SelectItem value={ALL}>Select transmission</SelectItem>
                     <SelectItem value="Manual">Manual</SelectItem>
                     <SelectItem value="Automatic">Automatic</SelectItem>
                   </SelectContent>
@@ -754,7 +755,7 @@ export default function App() {
                   <SelectValue placeholder="Select ownership" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">Select ownership</SelectItem>
+                  <SelectItem value={ALL}>Select ownership</SelectItem>
                   <SelectItem value="First Owner">First Owner</SelectItem>
                   <SelectItem value="Second Owner">Second Owner</SelectItem>
                   <SelectItem value="Third Owner">Third Owner</SelectItem>
