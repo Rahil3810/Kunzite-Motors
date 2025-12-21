@@ -312,10 +312,10 @@ export default function App() {
                 <SelectValue placeholder="Brand" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Brands</SelectItem>
-                {filters.brands.map(brand => (
-                  <SelectItem key={brand} value={brand}>{brand}</SelectItem>
-                ))}
+                  <SelectItem value="">All Brands</SelectItem>
+                  {filters.brands.map(brand => (
+                    <SelectItem key={brand} value={brand}>{brand}</SelectItem>
+                  ))}
               </SelectContent>
             </Select>
             
@@ -831,7 +831,6 @@ export default function App() {
                     <SelectValue placeholder="Select fuel type" />
                   </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="">Select fuel type</SelectItem>
                       <SelectItem value="Petrol">Petrol</SelectItem>
                       <SelectItem value="Diesel">Diesel</SelectItem>
                       <SelectItem value="CNG">CNG</SelectItem>
@@ -846,7 +845,6 @@ export default function App() {
                     <SelectValue placeholder="Select transmission" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">Select transmission</SelectItem>
                     <SelectItem value="Manual">Manual</SelectItem>
                     <SelectItem value="Automatic">Automatic</SelectItem>
                   </SelectContent>
@@ -872,7 +870,6 @@ export default function App() {
                   <SelectValue placeholder="Select ownership" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">Select ownership</SelectItem>
                   <SelectItem value="First Owner">First Owner</SelectItem>
                   <SelectItem value="Second Owner">Second Owner</SelectItem>
                   <SelectItem value="Third Owner">Third Owner</SelectItem>
