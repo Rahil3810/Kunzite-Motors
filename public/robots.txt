@@ -1,0 +1,9 @@
+# Kunzite Motors - Robots.txt
+User-agent: *
+Allow: /
+Allow: /api/cars
+
+Sitemap: https://kunzitemotors.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /api/auth/
