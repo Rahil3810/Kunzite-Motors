@@ -12,7 +12,7 @@
       "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
       "static/chunks/23-9a649419e55d1567.js",
       "static/chunks/main-app-e0d35659732ea17e.js",
-      "static/css/bd4c8e174fa6770f.css",
+      "static/css/c1f8b979c576483a.css",
       "static/chunks/app/layout-fdc968749666cee1.js"
     ],
     "/page": [
@@ -21,7 +21,42 @@
       "static/chunks/23-9a649419e55d1567.js",
       "static/chunks/main-app-e0d35659732ea17e.js",
       "static/chunks/397-ba721aab3557b4e1.js",
-      "static/chunks/app/page-9ba12d1094807b6e.js"
+      "static/chunks/app/page-7f1cc33bfd57c171.js"
+    ],
+    "/privacy-policy/page": [
+      "static/chunks/webpack-abad15af965c4a3a.js",
+      "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
+      "static/chunks/23-9a649419e55d1567.js",
+      "static/chunks/main-app-e0d35659732ea17e.js",
+      "static/chunks/app/privacy-policy/page-ff2dc46cc48fec0a.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-abad15af965c4a3a.js",
+      "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
+      "static/chunks/23-9a649419e55d1567.js",
+      "static/chunks/main-app-e0d35659732ea17e.js",
+      "static/chunks/app/contact/page-cf4712825c38fda6.js"
+    ],
+    "/terms-and-conditions/page": [
+      "static/chunks/webpack-abad15af965c4a3a.js",
+      "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
+      "static/chunks/23-9a649419e55d1567.js",
+      "static/chunks/main-app-e0d35659732ea17e.js",
+      "static/chunks/app/terms-and-conditions/page-f3d126a7f9c53949.js"
+    ],
+    "/about-us/page": [
+      "static/chunks/webpack-abad15af965c4a3a.js",
+      "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
+      "static/chunks/23-9a649419e55d1567.js",
+      "static/chunks/main-app-e0d35659732ea17e.js",
+      "static/chunks/app/about-us/page-ee609e549417d34f.js"
+    ],
+    "/refund-policy/page": [
+      "static/chunks/webpack-abad15af965c4a3a.js",
+      "static/chunks/fd9d1056-c4050f5b61ad0a3b.js",
+      "static/chunks/23-9a649419e55d1567.js",
+      "static/chunks/main-app-e0d35659732ea17e.js",
+      "static/chunks/app/refund-policy/page-9873382b198f53fe.js"
     ]
   }
 }

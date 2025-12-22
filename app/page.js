@@ -254,8 +254,6 @@ export default function App() {
               <div className="hidden md:flex flex-col items-end text-xs text-slate-600">
                 <a href="mailto:kunzitemotors@gmail.com" className="hover:text-slate-900">kunzitemotors@gmail.com</a>
                 <div className="flex gap-2">
-                  <span>+91 918748611</span>
-                  <span>|</span>
                   <span>+91 9187148611</span>
                 </div>
               </div>
@@ -555,7 +553,7 @@ export default function App() {
       {/* Footer */}
       <footer className="bg-slate-900 text-white mt-20">
         <div className="container mx-auto px-4 sm:px-6 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
               <div className="flex items-center space-x-3 mb-4">
                 <div className="p-2 bg-white/10 rounded-lg">
@@ -590,16 +588,18 @@ export default function App() {
             <div>
               <h4 className="font-semibold mb-4">Quick Links</h4>
               <div className="space-y-2 text-sm">
-                <a href="#" className="block text-slate-400 hover:text-white transition-colors">About Us</a>
-                <a href="#" className="block text-slate-400 hover:text-white transition-colors">Buy Cars</a>
-                <a href="#" className="block text-slate-400 hover:text-white transition-colors">Sell Cars</a>
-                <a href="#" className="block text-slate-400 hover:text-white transition-colors">Contact</a>
+                <a href="/about-us" className="block text-slate-400 hover:text-white transition-colors">About Us</a>
+                <a href="/privacy-policy" className="block text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
+                <a href="/terms-and-conditions" className="block text-slate-400 hover:text-white transition-colors">Terms &amp; Conditions</a>
+                <a href="/refund-policy" className="block text-slate-400 hover:text-white transition-colors">Refund Policy</a>
+                <a href="/contact" className="block text-slate-400 hover:text-white transition-colors">Contact</a>
               </div>
             </div>
           </div>
           
           <div className="border-t border-slate-800 mt-8 pt-8 text-center text-sm text-slate-400">
             <p>&copy; 2024 Kunzite Motors Private Limited. All rights reserved.</p>
+            <p className="mt-2">Payments on this site are collected only as described below: <strong>Payment 1</strong> — Booking / Reservation Amount; <strong>Payment 2</strong> — Inspection / Documentation Fee. Final vehicle purchase, ownership transfer, and the remaining payment are completed offline between buyer and seller.</p>
           </div>
         </div>
       </footer>
